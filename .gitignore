@@ -4,6 +4,8 @@ node_modules
 
 /src/generated/prisma
 
+prisma/dev.db
+
 
 # Dependências
 /node_modules

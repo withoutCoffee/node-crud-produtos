@@ -1,17 +1,9 @@
 import fastify from "fastify";
+import {produtoRoutes} from './routes/produtos.js'
 
 const app = fastify({ logger: false });
 
-app.get("/produtos", async (req, res) => {
-  const produto = {
-    id: 1,
-    nome:'produto',
-    categoria:'categoria',
-    marca:'marca'
-  };
-
-  return produto
-});
+app.register(produtoRoutes)
 
 
 app.listen({port:3333
