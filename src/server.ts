@@ -5,7 +5,6 @@ const app = fastify({ logger: false });
 
 app.register(produtoRoutes)
 
-
 app.listen({port:3333
     
 }).then(()=>{
